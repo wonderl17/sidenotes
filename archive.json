@@ -7,7 +7,14 @@
     "images": [],
     "sources": [],
     "published": 1798447378312,
-    "updated": 1798447378312
+    "updated": 1798447378312,
+    "cover": {
+      "id": "a6029acd05b85801d7dbe2d8c9405f176cc130dcf6e747f0f15ef2b0ef9f2f90",
+      "w": 1920,
+      "h": 960,
+      "bytes": 786590,
+      "model": "gpt-image-2.6-flare"
+    }
   },
   {
     "id": "40b0db68c1c5475681de",
