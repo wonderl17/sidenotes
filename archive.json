@@ -20,6 +20,13 @@
       }
     ],
     "published": 1798436342948,
-    "updated": 1798436342948
+    "updated": 1798436342948,
+    "cover": {
+      "id": "06a3863a5d374457361711e9a8788cd83c15388a3a9b2342e1ee485ea1f9cb3a",
+      "w": 1920,
+      "h": 960,
+      "bytes": 740632,
+      "model": "gpt-image-2.6-flare"
+    }
   }
 ]
